@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Onlyfaceless — ссылки</title>
+<style>
+  :root{
+    --bg:#0d0f12; --bg2:#14171c; --card:#181c22; --card-h:#1f242c;
+    --tx:#f2f4f7; --muted:#98a2b3; --line:#252a32;
+    --accent:#7dd3a8; --accent2:#5ec48f;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:radial-gradient(1200px 600px at 50% -10%, #1a1f26 0%, var(--bg) 60%);
+    color:var(--tx);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    min-height:100dvh;
+    display:flex;flex-direction:column;align-items:center;
+    padding:calc(48px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));
+  }
+  .wrap{width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center}
+
+  .ava{
+    width:92px;height:92px;border-radius:50%;
+    background:linear-gradient(135deg,#232a33,#12151a);
+    border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    font-size:30px;font-weight:700;letter-spacing:.5px;color:var(--accent);
+    box-shadow:0 8px 30px rgba(0,0,0,.45);
+    margin-bottom:18px;
+  }
+  h1{font-size:22px;font-weight:700;margin:0 0 6px;letter-spacing:.2px}
+  .tag{color:var(--muted);font-size:14px;margin:0 0 4px;text-align:center;line-height:1.5}
+  .rule{color:var(--muted);font-size:12.5px;margin:2px 0 26px;text-align:center;opacity:.8}
+
+  a.btn{
+    width:100%;text-decoration:none;color:var(--tx);
+    background:var(--card);border:1px solid var(--line);
+    border-radius:16px;padding:16px 18px;margin-bottom:13px;
+    display:flex;align-items:center;gap:14px;
+    transition:transform .12s ease, background .2s ease, border-color .2s ease;
+  }
+  a.btn:active{transform:scale(.985)}
+  @media(hover:hover){a.btn:hover{background:var(--card-h);border-color:#33404d}}
+  .btn .ico{font-size:22px;flex:0 0 auto;width:26px;text-align:center}
+  .btn .txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .btn .t1{font-size:15.5px;font-weight:600;line-height:1.25}
+  .btn .t2{font-size:12.5px;color:var(--muted);line-height:1.3}
+  .btn .arr{margin-left:auto;color:var(--muted);font-size:18px;flex:0 0 auto}
+
+  .primary{
+    background:linear-gradient(135deg, rgba(125,211,168,.16), rgba(94,196,143,.06));
+    border-color:rgba(125,211,168,.4);
+  }
+  @media(hover:hover){.primary:hover{border-color:rgba(125,211,168,.7)}}
+  .primary .t1{color:var(--accent)}
+
+  .foot{margin-top:22px;color:var(--muted);font-size:11.5px;text-align:center;opacity:.6;line-height:1.6}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="ava">OF</div>
+    <h1>Onlyfaceless</h1>
+    <p class="tag">ИИ · доход из дома · честно</p>
+    <p class="rule">Не показываю лицо — показываю результат</p>
+
+    <a class="btn primary" href="https://t.me/AnvarSharafievBot" target="_blank" rel="noopener">
+      <span class="ico">🌿</span>
+      <span class="txt">
+        <span class="t1">Пассивный доход из дома</span>
+        <span class="t2">жми — расскажу, как это работает</span>
+      </span>
+      <span class="arr">→</span>
+    </a>
+
+    <a class="btn" href="https://t.me/spectrproject" target="_blank" rel="noopener">
+      <span class="ico">📊</span>
+      <span class="txt">
+        <span class="t1">Мой канал — Spectr Project</span>
+        <span class="t2">контент, мысли, за кадром</span>
+      </span>
+      <span class="arr">→</span>
+    </a>
+
+    <a class="btn" href="https://t.me/spectrprjct" target="_blank" rel="noopener">
+      <span class="ico">💻</span>
+      <span class="txt">
+        <span class="t1">Написать мне</span>
+        <span class="t2">лендинг · бот · сайт · автоматизация</span>
+      </span>
+      <span class="arr">→</span>
+    </a>
+
+    <p class="foot">© Onlyfaceless · сделано на ИИ</p>
+  </div>
+</body>
+</html>
